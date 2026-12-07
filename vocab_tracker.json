@@ -1,225 +1,55 @@
 {
-  "week_start": "2026-11-30",
+  "week_start": "2026-12-07",
   "weekly_words": [
     {
-      "word": "adventure",
-      "meaning": "모험",
-      "date": "2026-11-30"
+      "word": "avoid",
+      "meaning": "피하다, 회피하다",
+      "date": "2026-12-07"
     },
     {
-      "word": "attend",
-      "meaning": "참석하다",
-      "date": "2026-11-30"
+      "word": "manage",
+      "meaning": "해내다, 관리하다",
+      "date": "2026-12-07"
     },
     {
-      "word": "focus",
-      "meaning": "집중하다 / 집중",
-      "date": "2026-11-30"
+      "word": "tend to",
+      "meaning": "~하는 경향이 있다",
+      "date": "2026-12-07"
     },
     {
-      "word": "condition",
-      "meaning": "조건, 상태",
-      "date": "2026-11-30"
+      "word": "hesitate",
+      "meaning": "망설이다, 주저하다",
+      "date": "2026-12-07"
     },
     {
-      "word": "relationship",
-      "meaning": "관계",
-      "date": "2026-11-30"
+      "word": "handle",
+      "meaning": "다루다, 처리하다",
+      "date": "2026-12-07"
     },
     {
-      "word": "interaction",
-      "meaning": "상호작용",
-      "date": "2026-11-30"
+      "word": "figure out",
+      "meaning": "알아내다, 이해하다",
+      "date": "2026-12-07"
     },
     {
-      "word": "analyze",
-      "meaning": "분석하다",
-      "date": "2026-11-30"
+      "word": "give up",
+      "meaning": "포기하다",
+      "date": "2026-12-07"
     },
     {
-      "word": "arrange",
-      "meaning": "정리하다, 준비하다",
-      "date": "2026-11-30"
+      "word": "keep in touch",
+      "meaning": "연락을 유지하다",
+      "date": "2026-12-07"
     },
     {
-      "word": "emphasize",
-      "meaning": "강조하다",
-      "date": "2026-11-30"
+      "word": "run into",
+      "meaning": "우연히 마주치다",
+      "date": "2026-12-07"
     },
     {
-      "word": "appreciate",
-      "meaning": "감사하다, 고마워하다",
-      "date": "2026-11-30"
-    },
-    {
-      "word": "express",
-      "meaning": "표현하다",
-      "date": "2026-12-01"
-    },
-    {
-      "word": "discover",
-      "meaning": "발견하다",
-      "date": "2026-12-01"
-    },
-    {
-      "word": "confirm",
-      "meaning": "확인하다",
-      "date": "2026-12-01"
-    },
-    {
-      "word": "process",
-      "meaning": "과정 / 처리하다",
-      "date": "2026-12-01"
-    },
-    {
-      "word": "compare",
-      "meaning": "비교하다",
-      "date": "2026-12-01"
-    },
-    {
-      "word": "consider",
-      "meaning": "숙고하다, 고려하다",
-      "date": "2026-12-01"
-    },
-    {
-      "word": "breathe",
-      "meaning": "호흡하다",
-      "date": "2026-12-01"
-    },
-    {
-      "word": "prepare",
-      "meaning": "준비하다",
-      "date": "2026-12-01"
-    },
-    {
-      "word": "excited",
-      "meaning": "신나는, 기대되는",
-      "date": "2026-12-01"
-    },
-    {
-      "word": "wonder",
-      "meaning": "궁금하다 / 경이",
-      "date": "2026-12-01"
-    },
-    {
-      "word": "share",
-      "meaning": "공유하다",
-      "date": "2026-12-02"
-    },
-    {
-      "word": "accept",
-      "meaning": "받아들이다",
-      "date": "2026-12-02"
-    },
-    {
-      "word": "imagine",
-      "meaning": "상상하다",
-      "date": "2026-12-02"
-    },
-    {
-      "word": "comfort",
-      "meaning": "위안 / 위로하다",
-      "date": "2026-12-02"
-    },
-    {
-      "word": "create",
-      "meaning": "창조하다",
-      "date": "2026-12-02"
-    },
-    {
-      "word": "succeed",
-      "meaning": "성공하다",
-      "date": "2026-12-02"
-    },
-    {
-      "word": "respect",
-      "meaning": "존경 / 존경하다",
-      "date": "2026-12-02"
-    },
-    {
-      "word": "arrive",
-      "meaning": "도착하다",
-      "date": "2026-12-02"
-    },
-    {
-      "word": "trust",
-      "meaning": "신뢰 / 신뢰하다",
-      "date": "2026-12-02"
-    },
-    {
-      "word": "engage",
-      "meaning": "참여하다, 끌다",
-      "date": "2026-12-02"
-    },
-    {
-      "word": "treat",
-      "meaning": "대하다 / 대접",
-      "date": "2026-12-03"
-    },
-    {
-      "word": "present",
-      "meaning": "선물 / 발표하다",
-      "date": "2026-12-03"
-    },
-    {
-      "word": "respond",
-      "meaning": "응답하다",
-      "date": "2026-12-03"
-    },
-    {
-      "word": "suggest",
-      "meaning": "제안하다",
-      "date": "2026-12-03"
-    },
-    {
-      "word": "upset",
-      "meaning": "속상한 / 화나게 하다",
-      "date": "2026-12-04"
-    },
-    {
-      "word": "awkward",
-      "meaning": "어색한, 불편한",
-      "date": "2026-12-04"
-    },
-    {
-      "word": "grateful",
-      "meaning": "감사하는",
-      "date": "2026-12-04"
-    },
-    {
-      "word": "annoyed",
-      "meaning": "짜증난, 성가신",
-      "date": "2026-12-04"
-    },
-    {
-      "word": "confident",
-      "meaning": "자신감 있는",
-      "date": "2026-12-04"
-    },
-    {
-      "word": "exhausted",
-      "meaning": "완전히 지친, 탈진한",
-      "date": "2026-12-04"
-    },
-    {
-      "word": "relieved",
-      "meaning": "안도한",
-      "date": "2026-12-04"
-    },
-    {
-      "word": "jealous",
-      "meaning": "질투하는, 시기하는",
-      "date": "2026-12-04"
-    },
-    {
-      "word": "embarrassed",
-      "meaning": "당황한, 창피한",
-      "date": "2026-12-04"
-    },
-    {
-      "word": "disappointed",
-      "meaning": "실망한",
-      "date": "2026-12-04"
+      "word": "bring up",
+      "meaning": "화제를 꺼내다 / 키우다",
+      "date": "2026-12-07"
     }
   ],
   "studied_words": [
@@ -232,7 +62,17 @@
     "relieved",
     "jealous",
     "embarrassed",
-    "disappointed"
+    "disappointed",
+    "avoid",
+    "manage",
+    "tend to",
+    "hesitate",
+    "handle",
+    "figure out",
+    "give up",
+    "keep in touch",
+    "run into",
+    "bring up"
   ],
   "wrong_answers": [],
   "quiz_history": []
